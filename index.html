@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Навчальний сайт про футбол: історія, правила, клуби, турніри та цікаві факти.">
+  <title>Футбольний простір</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" data-page="home"><span class="brand-icon">⚽</span><span>Футбольний<br><b>простір</b></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="navigation" id="navigation">
+        <button class="nav-link active" data-page="home">Головна</button>
+        <button class="nav-link" data-page="history">Історія</button>
+        <button class="nav-link" data-page="rules">Правила</button>
+        <button class="nav-link" data-page="clubs">Клуби</button>
+        <button class="nav-link" data-page="tournaments">Турніри</button>
+        <button class="nav-link" data-page="facts">Цікаві факти</button>
+        <button class="nav-link" data-page="contact">Про проєкт</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="welcome">
+        <div class="welcome-text">
+          <p class="eyebrow">СВІТ СПОРТУ ТА КОМАНДНОЇ ГРИ</p>
+          <h1>Ласкаво просимо<br>у світ <span>футболу!</span></h1>
+          <p>Футбол — це більше, ніж просто гра. Це командний дух, емоції, цікаві матчі та мільйони вболівальників у всьому світі.</p>
+          <button class="primary-btn" data-go="history">Дізнатися більше <span>→</span></button>
+        </div>
+        <div class="welcome-image">
+          <img src="images/stadium.svg" alt="Футбольний стадіон">
+          <div class="image-caption">ОДНА ГРА — МІЛЬЙОНИ ПРИХИЛЬНИКІВ</div>
+        </div>
+      </div>
+
+      <div class="intro-section">
+        <div class="section-heading">
+          <p class="eyebrow">ДОСЛІДЖУЙ САЙТ</p>
+          <h2>Що можна знайти тут?</h2>
+          <p>На цьому сайті зібрана основна інформація про найпопулярнішу гру у світі.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📖</div><h3>Історія футболу</h3>
+            <p>Дізнайся, як розвивалася гра та як вона стала популярною в усьому світі.</p>
+            <button class="text-link" data-go="history">Читати далі →</button>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📋</div><h3>Правила гри</h3>
+            <p>Основні правила, склад команди, тривалість матчу та робота судді.</p>
+            <button class="text-link" data-go="rules">Переглянути →</button>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🏆</div><h3>Клуби й турніри</h3>
+            <p>Відомі футбольні клуби та найпопулярніші змагання планети.</p>
+            <button class="text-link" data-go="clubs">Відкрити →</button>
+          </article>
+        </div>
+      </div>
+      <div class="quote-banner">
+        <span class="quote-mark">“</span>
+        <p>Футбол вчить перемагати разом і не здаватися після невдач.</p>
+        <small>ФУТБОЛЬНА ФІЛОСОФІЯ</small>
+      </div>
+    </section>
+
+    <section class="page content-page" id="history">
+      <div class="page-title"><p class="eyebrow">ВІД ПОЧАТКУ ДО СЬОГОДЕННЯ</p><h1>Історія футболу</h1><p>Як гра, знайома кожному, стала глобальним видом спорту.</p></div>
+      <div class="article-layout">
+        <div>
+          <h2>Як усе починалося?</h2>
+          <p>Ігри з м'ячем існували ще в давнину в різних народів. Проте сучасний футбол сформувався у Великій Британії. У XIX столітті почали з'являтися спільні правила, які зробили гру більш організованою.</p>
+          <h2>Поява спільних правил</h2>
+          <p>У 1863 році в Англії створили Футбольну асоціацію та затвердили правила гри. Цю подію часто вважають важливим етапом у становленні сучасного футболу.</p>
+          <h2>Футбол сьогодні</h2>
+          <p>Сьогодні футбол є одним із найпопулярніших видів спорту. Проводяться національні чемпіонати, міжнародні турніри та чемпіонати світу. У футбол грають як професіонали, так і аматори.</p>
+        </div>
+        <aside class="info-panel"><div class="panel-icon">⚽</div><h3>Коротко про історію</h3><ul><li><b>1863 рік</b> — створення Футбольної асоціації Англії.</li><li><b>1904 рік</b> — заснування ФІФА.</li><li><b>1930 рік</b> — перший чемпіонат світу серед чоловічих збірних.</li></ul></aside>
+      </div>
+    </section>
+
+    <section class="page content-page" id="rules">
+      <div class="page-title"><p class="eyebrow">ЯК ПРАЦЮЄ ГРА</p><h1>Основні правила футболу</h1><p>Коротко про головне, що потрібно знати про футбольний матч.</p></div>
+      <div class="rules-grid">
+        <article class="rule-card"><span>01</span><h3>Команди</h3><p>На полі грають дві команди. У кожній — до 11 гравців, включно з воротарем.</p></article>
+        <article class="rule-card"><span>02</span><h3>Тривалість</h3><p>Звичайний матч триває два тайми по 45 хвилин із перервою між ними.</p></article>
+        <article class="rule-card"><span>03</span><h3>Мета гри</h3><p>Потрібно забити більше голів у ворота суперника, дотримуючись правил.</p></article>
+        <article class="rule-card"><span>04</span><h3>Гра руками</h3><p>Польовим гравцям не можна навмисно грати руками. Воротар має особливі права у власному штрафному майданчику.</p></article>
+        <article class="rule-card"><span>05</span><h3>Порушення</h3><p>За порушення суддя може призначити штрафний удар, пенальті або показати картку.</p></article>
+        <article class="rule-card"><span>06</span><h3>Суддя</h3><p>Арбітр стежить за дотриманням правил і контролює перебіг матчу.</p></article>
+      </div>
+    </section>
+
+    <section class="page content-page" id="clubs">
+      <div class="page-title"><p class="eyebrow">ВЕЛИКІ ІМЕНА</p><h1>Відомі футбольні клуби</h1><p>Кілька команд, які мають велику історію та багато прихильників.</p></div>
+      <div class="club-grid">
+        <article class="club-card"><div class="club-emblem madrid">RM</div><h3>Реал Мадрид</h3><p>Іспанія · Мадрид</p><span class="tag">Ла Ліга</span></article>
+        <article class="club-card"><div class="club-emblem barca">FCB</div><h3>Барселона</h3><p>Іспанія · Барселона</p><span class="tag">Ла Ліга</span></article>
+        <article class="club-card"><div class="club-emblem liverpool">LFC</div><h3>Ліверпуль</h3><p>Англія · Ліверпуль</p><span class="tag">Прем'єр-ліга</span></article>
+        <article class="club-card"><div class="club-emblem bayern">FCB</div><h3>Баварія</h3><p>Німеччина · Мюнхен</p><span class="tag">Бундесліга</span></article>
+        <article class="club-card"><div class="club-emblem city">MC</div><h3>Манчестер Сіті</h3><p>Англія · Манчестер</p><span class="tag">Прем'єр-ліга</span></article>
+        <article class="club-card"><div class="club-emblem dynamo">ДК</div><h3>Динамо Київ</h3><p>Україна · Київ</p><span class="tag">УПЛ</span></article>
+      </div>
+    </section>
+
+    <section class="page content-page" id="tournaments">
+      <div class="page-title"><p class="eyebrow">ЗМАГАННЯ НАЙВИЩОГО РІВНЯ</p><h1>Футбольні турніри</h1><p>Найвідоміші змагання клубів і національних збірних.</p></div>
+      <div class="tournament-list">
+        <article class="tournament"><div class="trophy">🏆</div><div><h3>Чемпіонат світу</h3><p>Міжнародний турнір національних збірних, який проводиться раз на чотири роки.</p></div><span class="tag">Збірні</span></article>
+        <article class="tournament"><div class="trophy">⭐</div><div><h3>Ліга чемпіонів УЄФА</h3><p>Один із найпрестижніших клубних турнірів європейського футболу.</p></div><span class="tag">Клуби</span></article>
+        <article class="tournament"><div class="trophy">🌍</div><div><h3>Чемпіонат Європи</h3><p>Змагання національних збірних країн Європи, яке проходить раз на чотири роки.</p></div><span class="tag">Збірні</span></article>
+        <article class="tournament"><div class="trophy">🇺🇦</div><div><h3>Українська Прем'єр-ліга</h3><p>Головний дивізіон чемпіонату України з футболу серед чоловічих команд.</p></div><span class="tag">Україна</span></article>
+      </div>
+    </section>
+
+    <section class="page content-page" id="facts">
+      <div class="page-title"><p class="eyebrow">ЦЕ ЦІКАВО</p><h1>Факти про футбол</h1><p>Кілька фактів, які допоможуть подивитися на гру по-новому.</p></div>
+      <div class="facts-grid">
+        <article class="fact"><b>01</b><p>Футбол є популярним майже в усіх куточках світу.</p></article>
+        <article class="fact"><b>02</b><p>Стандартний футбольний матч має два тайми по 45 хвилин.</p></article>
+        <article class="fact"><b>03</b><p>У футбольній команді важливі не лише нападники, а й захисники та воротар.</p></article>
+        <article class="fact"><b>04</b><p>Футбол розвиває витривалість, координацію та командну взаємодію.</p></article>
+        <article class="fact"><b>05</b><p>Перший чемпіонат світу відбувся в Уругваї у 1930 році.</p></article>
+        <article class="fact"><b>06</b><p>У футбол можна грати на професійному полі, у спортзалі або просто у дворі.</p></article>
+      </div>
+    </section>
+
+    <section class="page content-page" id="contact">
+      <div class="page-title"><p class="eyebrow">НАВЧАЛЬНА РОБОТА</p><h1>Про цей проєкт</h1><p>Інформаційний сайт, присвячений футболу.</p></div>
+      <div class="about-box">
+        <div class="about-ball">⚽</div>
+        <div><h2>Мета сайту</h2><p>Мета цього проєкту — зібрати в одному місці цікаву та корисну інформацію про футбол: його історію, правила, відомі клуби й турніри.</p><p>Сайт створений як навчальна робота з використанням HTML, CSS та JavaScript. У ньому є меню для переходу між розділами, адаптивне оформлення та інтерактивні елементи.</p><h3>Виконавці</h3><p>Навчальний проєкт учнів 11-Б класу.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner"><a class="brand footer-brand" href="#" data-page="home">⚽ ФУТБОЛЬНИЙ ПРОСТІР</a><p>Навчальний сайт про найпопулярнішу гру у світі</p><p class="copyright">© 2026 · Усі матеріали мають освітній характер</p></div>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="На початок сторінки">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
