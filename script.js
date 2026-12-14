@@ -4,6 +4,13 @@ const navLinks = document.querySelectorAll('.nav-link');
 const pages = document.querySelectorAll('.page');
 const toTop = document.getElementById('toTop');
 
+// Посилання на другу HTML-сторінку сайту.
+const mediaLink = document.createElement('a');
+mediaLink.className = 'nav-link';
+mediaLink.href = 'about.html';
+mediaLink.textContent = 'Медіа та проєкт';
+nav.appendChild(mediaLink);
+
 function showPage(pageName) {
   const target = document.getElementById(pageName);
   if (!target) return;
